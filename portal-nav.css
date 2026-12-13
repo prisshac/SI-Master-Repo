@@ -1,0 +1,1 @@
+.portal-nav{display:flex;flex-wrap:wrap;gap:8px 22px;align-items:center;background:#20232b;color:#fff;padding:12px clamp(16px,4vw,50px);font:600 13px/1.5 system-ui,sans-serif}.portal-nav a{color:#fff;text-decoration:none}.portal-nav a:first-child{font-weight:800}.portal-nav a:hover{text-decoration:underline}.portal-nav span{opacity:.55}

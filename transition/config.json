@@ -1,0 +1,31 @@
+{
+  "defaultSheet": "Courses, Sessions, Meetings",
+  "accountabilityWeeks": 15,
+  "timekeepingLastWeek": 16,
+  "competitionStart": 3,
+  "includeCoordinatorsInPlanning": true,
+  "links": {
+    "planning": "",
+    "timekeeping": "",
+    "timecards": "",
+    "cancellation": "",
+    "no_show": "",
+    "reflection": "",
+    "points": "",
+    "observation_backend": "",
+    "correction_backend": "",
+    "point_system": ""
+  },
+  "silHighMinutes": 840,
+  "coordinatorHighMinutes": 950,
+  "coordinatorLastWeek": null,
+  "competitionLastWeek": null,
+  "excludedAverageWeeks": [],
+  "requireCompleteCompetitionWeek": true,
+  "competitionPoints": 2,
+  "escalationContact": "program supervisor",
+  "coordinatorReviewer": "program supervisor",
+  "accountabilityMinPoints": -30,
+  "accountabilityMaxPoints": 30,
+  "coordinatorObservationSlots": 2
+}
